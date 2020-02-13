@@ -3,8 +3,17 @@ Welcome to the tec-RELAY wiki!
 ## Abstract
 
 ## Introduction 
+Using asm code measure the response time of various mechanical relays and solid state relays.
+Convert asm code to forth code and repeat test.
+Table the differences. Report.
+
+
+
+
 
 ## Observe and Question 
+
+
 
 ## Theory - testable
 
