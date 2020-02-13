@@ -8,6 +8,10 @@ Convert asm code to forth code and repeat test.
 Table the differences. Report.
 
 
+Connect relays to other projects and see how well they perform, eg; cnc, globe, robot arm etc.
+
+
+
 
 
 
